@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Enuka Nimsara — 0xenkil Banner" />
+  <img src="./assets/banner.jpg" width="100%" alt="Enuka Nimsara — 0xenkil" />
+  <h1>Enuka Nimsara</h1>
+  <p><strong><code>0xenkil</code></strong> &nbsp;·&nbsp; Cybersecurity &nbsp;·&nbsp; Multi-Agent AI &nbsp;·&nbsp; Automation &nbsp;·&nbsp; Full-Stack</p>
 </div>
 
 <br/>
