@@ -1,6 +1,6 @@
-# `0xenkil`
+# Enuka Nimsara
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1200&color=3FB950&vCenter=true&width=720&height=34&lines=%24+enuka_nimsara+%E2%80%94+offensive+security+%26+AI+systems+engineer;%24+autonomous+red-team+engines+%C2%B7+attack-graph+orchestration;%24+24%2F7+infrastructure+agents+%C2%B7+multi-provider+LLM+routing;%24+full-stack+architecture%2C+native+desktop+%26+network+tooling)](https://github.com/0xenkil)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1200&color=3FB950&vCenter=true&width=680&height=36&lines=0xenkil++%2F%2F++Offensive+Security+%26+AI;Exploring+how+systems+work+under+the+hood;Building+autonomous+agents+%26+security+tooling;Automating+everything+worth+repeating)](https://github.com/0xenkil)
 
 [![Views](https://komarev.com/ghpvc/?username=0xenkil&style=flat-square&color=238636&labelColor=0d1117&label=views)](https://github.com/0xenkil)
 [![GitHub](https://img.shields.io/badge/github-0xenkil-161b22?style=flat-square&labelColor=0d1117&logo=github&logoColor=c9d1d9)](https://github.com/0xenkil)
@@ -11,13 +11,13 @@
 
 ### `// about`
 
-I'm **Enuka Nimsara** (`0xenkil`) — an engineer focused on **autonomous offensive security tooling**, **multi-agent AI systems**, and **production software architecture**. I build deterministic pipelines that connect LLMs, security CLIs, Linux infrastructure, and modern web/desktop stacks without brittle manual workflows.
+Driven by curiosity and figuring out how systems actually behave under the hood. Most of my time goes into **offensive security automation**, **autonomous AI agents**, and **building tools** that take messy manual work and turn it into clean, reliable pipelines across Python, TypeScript, and Linux.
 
 ```yaml
-identity:   Enuka Nimsara (0xenkil)
-domains:    [offensive-security, autonomous-agents, full-stack, systems-infra]
+handle:     0xenkil
+interests:  [offensive-security, autonomous-agents, systems-internals, full-stack]
 runtime:    [python, typescript, c++, bash, powershell, linux]
-standards:  zero-hardcoding logic, reproducible evidence, strict verification
+approach:   break it to understand it, verify the output, automate the rest
 ```
 
 ---
