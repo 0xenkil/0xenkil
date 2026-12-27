@@ -1,67 +1,118 @@
+# `0xenkil`
+
+[![Typing Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=1100&color=06B6D4&vCenter=true&width=720&height=36&lines=%24+enuka_nimsara+%E2%80%94+security+%26+AI+systems+engineer;%24+building+autonomous+red-team+%26+recon+pipelines;%24+multi-agent+LLM+orchestration+%26+automation;%24+full-stack+web%2C+media+tooling+%26+cloud+infra)](https://github.com/0xenkil)
+
+[![Views](https://komarev.com/ghpvc/?username=0xenkil&style=flat-square&color=0d9488&label=views)](https://github.com/0xenkil)
+[![GitHub](https://img.shields.io/badge/github-0xenkil-0d1117?style=flat-square&logo=github&logoColor=c9d1d9&labelColor=161b22)](https://github.com/0xenkil)
+[![Stack](https://img.shields.io/badge/core-python_%C2%B7_ts_%C2%B7_linux-0d1117?style=flat-square&color=06b6d4&labelColor=161b22)](https://github.com/0xenkil)
+[![Timezone](https://img.shields.io/badge/tz-UTC%2B5%3A30-0d1117?style=flat-square&color=475569&labelColor=161b22)](https://github.com/0xenkil)
+
+---
+
+### `// about`
+
+I'm **Enuka Nimsara** (`0xenkil`) — a developer focused on **offensive security tooling**, **multi-agent AI systems**, and **automation engineering**. I like taking messy, repetitive manual workflows and turning them into structured, verified pipelines across Python, TypeScript, Linux, and the cloud.
+
+```yaml
+handle:    0xenkil
+focus:     [security-automation, multi-agent-ai, full-stack, infra]
+principle: verify everything, automate the repeatable, keep commits clean
+```
+
+---
+
+### `// systems`
+
+<details open>
+<summary><b>01 &nbsp;|&nbsp; Autonomous Recon &amp; Red-Team Swarm</b> &nbsp;—&nbsp; <code>Python · LLM Orchestration · Security CLIs</code></summary>
+<br/>
+
+Multi-agent CLI framework designed to coordinate real reconnaissance and assessment tools with strict guardrails, sanitized outputs, and reproducible reports.
+
+- Orchestrates `nuclei`, `sqlmap`, `dalfox`, `whatweb`, and subdomain recon workflows
+- Structured report fusion with trace logging and hallucination checks
+- Hardened with static analysis &amp; type checks (`bandit`, `mypy`, `flake8`)
+
+</details>
+
+<details>
+<summary><b>02 &nbsp;|&nbsp; Multi-Agent Video &amp; Reels Factory</b> &nbsp;—&nbsp; <code>TypeScript · React · Remotion · Node.js</code></summary>
+<br/>
+
+Local agent-driven short-form video production pipeline built for repeatable rendering, previewing, and asset generation.
+
+- Programmatic composition &amp; cover frame generation via Remotion
+- Automated studio workflow with TypeScript validation
+- Paired with custom CLI media processing utilities
+
+</details>
+
+<details>
+<summary><b>03 &nbsp;|&nbsp; AI Business Knowledge &amp; Lead Automation</b> &nbsp;—&nbsp; <code>Python · Node.js · LLMs · WhatsApp</code></summary>
+<br/>
+
+End-to-end automation workflows connecting structured business context to conversational messaging and lead capture.
+
+- Multi-provider LLM routing with fallback handling
+- Structured knowledge retrieval and automated response pipelines
+- Focused on low-latency, maintainable automation scripts
+
+</details>
+
+<details>
+<summary><b>04 &nbsp;|&nbsp; Full-Stack Web &amp; Database Platforms</b> &nbsp;—&nbsp; <code>PHP · MySQL · JavaScript · HTML/CSS</code></summary>
+<br/>
+
+Custom web applications featuring clean UI design, database schemas, and role-separated dashboards.
+
+- Separate customer and admin portals with upload handling
+- Relational schema design and server-side validation
+- Modern responsive redesigns and frontend polish
+
+</details>
+
+<details>
+<summary><b>05 &nbsp;|&nbsp; Cryptography, Cloud &amp; Networking Labs</b> &nbsp;—&nbsp; <code>OpenSSL · Bash · Kali · AWS · WSL</code></summary>
+<br/>
+
+Practical infrastructure, security lab engineering, and custom routing configurations.
+
+- Symmetric/asymmetric encryption and hashing workflows with OpenSSL
+- Isolated Kali Linux / Metasploitable testing environments
+- AWS setup, VPS-to-WSL migrations, and custom `sing-box` configs
+
+</details>
+
+---
+
+### `// stack`
+
+<table>
+  <tr>
+    <td width="160"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,ts,js,bash,php,html,css&theme=dark" alt="Languages" height="36" /></td>
+  </tr>
+  <tr>
+    <td><b>Web &amp; Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nodejs,mysql&theme=dark" alt="Web and Data" height="36" /> &nbsp;<img src="https://img.shields.io/badge/Remotion-161b22?style=flat-square&logo=youtube&logoColor=06b6d4" alt="Remotion" /> <img src="https://img.shields.io/badge/Multi--Agent_LLMs-161b22?style=flat-square&logo=openai&logoColor=10b981" alt="LLM Agents" /></td>
+  </tr>
+  <tr>
+    <td><b>Security &amp; Infra</b></td>
+    <td><img src="https://skillicons.dev/icons?i=linux,kali,aws,git,vscode&theme=dark" alt="Security and Infra" height="36" /> &nbsp;<img src="https://img.shields.io/badge/OpenSSL-161b22?style=flat-square&logo=openssl&logoColor=c9d1d9" alt="OpenSSL" /> <img src="https://img.shields.io/badge/Nuclei-161b22?style=flat-square&color=0d9488" alt="Nuclei" /> <img src="https://img.shields.io/badge/SQLMap-161b22?style=flat-square&color=06b6d4" alt="SQLMap" /> <img src="https://img.shields.io/badge/sing--box-161b22?style=flat-square&color=475569" alt="sing-box" /></td>
+  </tr>
+</table>
+
+---
+
+### `// activity`
+
 <div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1100&color=00E676&center=true&vCenter=true&width=700&height=55&lines=Hi%2C+I'm+Enuka+Nimsara+(0xenkil);Cybersecurity+%26+Red-Team+Automation;Multi-Agent+AI+%26+LLM+Systems;Full-Stack+Web+%26+Cloud+Engineering)](https://git.io/typing-svg)
-
-![Profile Views](https://komarev.com/ghpvc/?username=0xenkil&style=flat-square&color=00e676&label=PROFILE+VIEWS)
-[![GitHub](https://img.shields.io/badge/GitHub-0xenkil-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/0xenkil)
-![Focus](https://img.shields.io/badge/Focus-Security_%26_AI_Systems-06b6d4?style=flat-square)
-
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0xenkil&theme=github_dark" width="100%" alt="0xenkil Profile Summary" />
 </div>
-
----
-
-### 👋 Hi, I'm Enuka Nimsara
-
-I'm a developer and security builder working under **`0xenkil`**. I specialize in **offensive security automation**, **multi-agent AI systems**, and **full-stack web applications**—turning complex manual workflows into clean, reliable, automated pipelines.
-
----
-
-### 🚀 What I Build
-
-- 🛡️ **Security & Red-Team Automation:** Multi-agent reconnaissance and vulnerability-assessment frameworks orchestrating tools like `nuclei`, `sqlmap`, `dalfox`, and `whatweb` with output sanitization, verification guardrails, and fused reporting.
-- 🤖 **AI Agents & LLM Workflows:** Autonomous agent swarms, multi-provider LLM routing with fallback handling, trace logging, AI business knowledge systems, and WhatsApp lead-generation automation.
-- 🎬 **Video & Media Pipelines:** Local multi-agent short-form video generation factory built with React, TypeScript, and Remotion, plus custom CLI media utilities.
-- 🌐 **Full-Stack Web & Database Systems:** End-to-end web platforms built with PHP, MySQL, JavaScript, and React—including role-based admin/customer portals and modern UI redesigns.
-- ☁️ **Cloud, Linux & Networking:** AWS cloud setups, VPS-to-WSL migrations, OpenSSL/cryptography labs, isolated Kali Linux / Metasploitable environments, and custom `sing-box` VPN configurations.
-
----
-
-### 🛠️ Tech Stack
-
-<div align="center">
-
-[![Tech Stack Icons](https://skillicons.dev/icons?i=py,ts,js,bash,php,html,css,react,nodejs,mysql,linux,kali,aws,git,vscode)](https://skillicons.dev)
 
 <br/>
 
-![Nuclei](https://img.shields.io/badge/NUCLEI-10b981?style=flat-square)
-![SQLMap](https://img.shields.io/badge/SQLMAP-06b6d4?style=flat-square)
-![Dalfox](https://img.shields.io/badge/DALFOX-1e293b?style=flat-square)
-![OpenSSL](https://img.shields.io/badge/OPENSSL-721412?style=flat-square&logo=openssl&logoColor=white)
-![Remotion](https://img.shields.io/badge/REMOTION-0b84f3?style=flat-square)
-![OSINT](https://img.shields.io/badge/OSINT-334155?style=flat-square)
-![sing-box](https://img.shields.io/badge/SING--BOX-0f766e?style=flat-square)
-
-</div>
-
-<br/>
-
-- **Languages:** Python, TypeScript, JavaScript, Bash, PHP, SQL, HTML5, CSS3
-- **Security & Recon:** Kali Linux, OpenSSL, Nuclei, SQLMap, Dalfox, WhatWeb, Bandit, Mypy, Flake8
-- **Frameworks & AI:** React, Node.js, Remotion, Multi-Agent LLM Orchestration, WhatsApp Automation
-- **Cloud & Tools:** AWS, MySQL, Linux, WSL, VirtualBox, Git, `sing-box`
-
----
-
-### 📊 GitHub Stats
-
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=0xenkil&theme=tokyonight&hide_border=true&border_radius=8" alt="0xenkil GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=0xenkil&show_icons=true&theme=tokyonight&hide_border=true&border_radius=8&include_all_commits=true" alt="0xenkil GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xenkil&layout=compact&theme=tokyonight&hide_border=true&border_radius=8" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=0xenkil&theme=github-dark-blue&hide_border=true&border_radius=8&ring=06b6d4&fire=10b981&currStreakNum=f0f6fc&sideNums=06b6d4&sideLabels=8b949e&currStreakLabel=10b981&dates=6e7681" height="165" alt="0xenkil Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0xenkil&theme=github_dark" height="165" alt="0xenkil Stats" />
 </div>
