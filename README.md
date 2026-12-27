@@ -88,24 +88,24 @@ Practical infrastructure, security lab engineering, and custom routing configura
 ### `// stack`
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,bash,php,html,css,react,nodejs,mysql,firebase&theme=dark&perline=11" alt="Languages and Web" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,java,php,bash,powershell,html,css,react,nodejs,express&theme=dark&perline=12" alt="Languages and Web" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=linux,kali,aws,cloudflare,git,vscode&theme=dark&perline=11" alt="Security and Infrastructure" />
+  <img src="https://skillicons.dev/icons?i=electron,mysql,redis,firebase,cloudflare,aws,linux,kali,ubuntu,git,github,vscode&theme=dark&perline=12" alt="Data, Cloud, Security and Tooling" />
 </div>
 
 <br/>
 
 <div align="center">
   <img src="https://img.shields.io/badge/Sanity-161b22?style=flat-square&logo=sanity&logoColor=f03e2f" alt="Sanity" />
-  <img src="https://img.shields.io/badge/Cloudflare-161b22?style=flat-square&logo=cloudflare&logoColor=f38020" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Firebase-161b22?style=flat-square&logo=firebase&logoColor=ffca28" alt="Firebase" />
   <img src="https://img.shields.io/badge/Remotion-161b22?style=flat-square&color=06b6d4" alt="Remotion" />
+  <img src="https://img.shields.io/badge/MCP-161b22?style=flat-square&color=10b981" alt="Model Context Protocol" />
   <img src="https://img.shields.io/badge/Multi--Agent_LLMs-161b22?style=flat-square&color=10b981" alt="Multi-Agent LLMs" />
   <img src="https://img.shields.io/badge/OpenSSL-161b22?style=flat-square&color=c9d1d9" alt="OpenSSL" />
   <img src="https://img.shields.io/badge/Nuclei-161b22?style=flat-square&color=0d9488" alt="Nuclei" />
   <img src="https://img.shields.io/badge/SQLMap-161b22?style=flat-square&color=06b6d4" alt="SQLMap" />
   <img src="https://img.shields.io/badge/Dalfox-161b22?style=flat-square&color=64748b" alt="Dalfox" />
   <img src="https://img.shields.io/badge/sing--box-161b22?style=flat-square&color=475569" alt="sing-box" />
+  <img src="https://img.shields.io/badge/npm-161b22?style=flat-square&logo=npm&logoColor=cb3837" alt="npm" />
 </div>
 
 ---
