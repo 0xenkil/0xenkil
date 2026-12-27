@@ -87,20 +87,26 @@ Practical infrastructure, security lab engineering, and custom routing configura
 
 ### `// stack`
 
-<table>
-  <tr>
-    <td width="160"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,ts,js,bash,php,html,css&theme=dark" alt="Languages" height="36" /></td>
-  </tr>
-  <tr>
-    <td><b>Web &amp; Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nodejs,mysql,firebase&theme=dark" alt="Web and Data" height="36" /> &nbsp;<img src="https://img.shields.io/badge/Sanity-161b22?style=flat-square&logo=sanity&logoColor=f03e2f" alt="Sanity" /> <img src="https://img.shields.io/badge/Remotion-161b22?style=flat-square&logo=youtube&logoColor=06b6d4" alt="Remotion" /> <img src="https://img.shields.io/badge/Multi--Agent_LLMs-161b22?style=flat-square&logo=openai&logoColor=10b981" alt="LLM Agents" /></td>
-  </tr>
-  <tr>
-    <td><b>Security &amp; Infra</b></td>
-    <td><img src="https://skillicons.dev/icons?i=linux,kali,aws,cloudflare,git,vscode&theme=dark" alt="Security and Infra" height="36" /> &nbsp;<img src="https://img.shields.io/badge/OpenSSL-161b22?style=flat-square&logo=openssl&logoColor=c9d1d9" alt="OpenSSL" /> <img src="https://img.shields.io/badge/Nuclei-161b22?style=flat-square&color=0d9488" alt="Nuclei" /> <img src="https://img.shields.io/badge/SQLMap-161b22?style=flat-square&color=06b6d4" alt="SQLMap" /> <img src="https://img.shields.io/badge/sing--box-161b22?style=flat-square&color=475569" alt="sing-box" /></td>
-  </tr>
-</table>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,bash,php,html,css,react,nodejs,mysql,firebase&theme=dark&perline=11" alt="Languages and Web" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=linux,kali,aws,cloudflare,git,vscode&theme=dark&perline=11" alt="Security and Infrastructure" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Sanity-161b22?style=flat-square&logo=sanity&logoColor=f03e2f" alt="Sanity" />
+  <img src="https://img.shields.io/badge/Cloudflare-161b22?style=flat-square&logo=cloudflare&logoColor=f38020" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Firebase-161b22?style=flat-square&logo=firebase&logoColor=ffca28" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Remotion-161b22?style=flat-square&color=06b6d4" alt="Remotion" />
+  <img src="https://img.shields.io/badge/Multi--Agent_LLMs-161b22?style=flat-square&color=10b981" alt="Multi-Agent LLMs" />
+  <img src="https://img.shields.io/badge/OpenSSL-161b22?style=flat-square&color=c9d1d9" alt="OpenSSL" />
+  <img src="https://img.shields.io/badge/Nuclei-161b22?style=flat-square&color=0d9488" alt="Nuclei" />
+  <img src="https://img.shields.io/badge/SQLMap-161b22?style=flat-square&color=06b6d4" alt="SQLMap" />
+  <img src="https://img.shields.io/badge/Dalfox-161b22?style=flat-square&color=64748b" alt="Dalfox" />
+  <img src="https://img.shields.io/badge/sing--box-161b22?style=flat-square&color=475569" alt="sing-box" />
+</div>
 
 ---
 
