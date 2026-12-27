@@ -11,12 +11,12 @@
 
 ### `// about`
 
-Driven by curiosity and figuring out how systems actually behave under the hood. Most of my time goes into **offensive security automation**, **autonomous AI agents**, and **building tools** that take messy manual work and turn it into clean, reliable pipelines across Python, TypeScript, and Linux.
+Driven by curiosity and figuring out how systems actually behave under the hood. Most of my time goes into **offensive security automation**, **autonomous AI agents**, **native & serverless systems**, and **building tools** that turn complex manual work into clean, reliable pipelines.
 
 ```yaml
 handle:     0xenkil
-interests:  [offensive-security, autonomous-agents, systems-internals, full-stack]
-runtime:    [python, typescript, c++, bash, powershell, linux]
+interests:  [offensive-security, autonomous-agents, native-systems, full-stack, cloud-infra]
+languages:  [python, typescript, javascript, c, c++, c#, java, php, sql, bash, powershell]
 approach:   break it to understand it, verify the output, automate the rest
 ```
 
@@ -27,68 +27,71 @@ approach:   break it to understand it, verify the output, automate the rest
 | Repository | Architecture &amp; Scope | Core Stack |
 | :--- | :--- | :--- |
 | **[GhostWire-V2](https://github.com/0xenkil/GhostWire-V2)** | Autonomous AI red-team &amp; penetration testing engine with multi-agent orchestration, self-learning WAF evasion, dynamic CVE mapping, and attack-graph reasoning. | `Python` `Multi-Agent` `Security CLIs` |
-| **[overseer](https://github.com/0xenkil/overseer)** | 24/7 autonomous AI sysadmin agent that manages self-hosted Linux servers from Telegram — executes ops tasks, monitors daemons, and alerts when services fail. | `Python` `Linux` `Telegram` `DevOps` |
-| **[GhostRecon](https://github.com/0xenkil/GhostRecon)** | AI-assisted web &amp; attack-surface reconnaissance sibling of GhostWire for automated subdomain discovery, fingerprinting, and structured OSINT output. | `Python` `OSINT` `Recon` |
+| **[overseer](https://github.com/0xenkil/overseer)** | 24/7 autonomous AI sysadmin agent that manages self-hosted Linux servers from Telegram — executes ops tasks, monitors systemd daemons, and alerts on failure. | `Python` `Linux` `Systemd` `Telegram` |
+| **[GhostRecon](https://github.com/0xenkil/GhostRecon)** | AI-assisted web &amp; attack-surface reconnaissance sibling of GhostWire with scope/SSRF guards, citation-enforced findings, and drift diffing. | `Python` `OSINT` `Recon` |
 
 ---
 
 ### `// systems_&_engineering`
 
 <details open>
-<summary><b>01 &nbsp;|&nbsp; Offensive Security &amp; Autonomous Red-Team Engines</b> &nbsp;—&nbsp; <code>Python · Attack Graphs · Security CLIs</code></summary>
+<summary><b>01 &nbsp;|&nbsp; Offensive Security, Recon &amp; Attack-Surface Engines</b> &nbsp;—&nbsp; <code>Python · Attack Graphs · Recon &amp; Exploit CLIs</code></summary>
 <br/>
 
-Designing multi-agent security frameworks that coordinate real offensive tools under strict execution guardrails and verifiable reporting.
+Designing multi-agent security frameworks that coordinate real offensive tools under strict scope, SSRF, and citation guardrails.
 
-- **Orchestration &amp; Reasoning:** Zero-hardcoding decision loops, attack-graph state tracking, dynamic CVE correlation, and adaptive WAF evasion
-- **Tool Runners:** Automated execution, parsing, and output sanitization across `nuclei`, `sqlmap`, `dalfox`, `whatweb`, and subdomain enumeration pipelines
-- **Reliability &amp; Auditing:** Hallucination-prevention checks, structured report fusion, JSONL trace logging, and static verification (`bandit`, `mypy`, `flake8`)
+- **Scanning &amp; Surface Recon:** Automated runners and streaming parsers for `nmap`, `masscan`, `subfinder`, `httpx`, `katana`, `ffuf`, `gobuster`, `amass`, `gau`, `waybackurls`, `arjun`, `hakrawler`, `dirsearch`, `nikto`, `wpscan`, `whatweb`, and `wafw00f`
+- **Exploitation &amp; Evasion:** Orchestration across `nuclei`, `sqlmap`, `dalfox`, `metasploit (msfconsole)`, `hydra`, `john`, `enum4linux`, and `smbclient`, paired with adaptive WAF evasion, TLS fingerprint spoofing (`curl-impersonate`), and `Tor` / `Proxychains4` routing
+- **OSINT &amp; Web Auditing:** `Shodan`, `VirusTotal`, `theHarvester`, `crt.sh` CT logs, JS bundle &amp; `.js.map` source-map secret/bucket inspection, subdomain-takeover detection, CORS/CSP/HSTS directive checks, and TLS auditing (`sslscan`, `sslyze`, `testssl`)
+- **Verification &amp; Quality:** Citation-enforced reporting, JSONL trace logging, and static/test hardening (`pytest`, `ruff`, `mypy`, `bandit`, `flake8`)
 
 </details>
 
 <details>
-<summary><b>02 &nbsp;|&nbsp; Infrastructure Agents, LLM Routing &amp; Data Pipelines</b> &nbsp;—&nbsp; <code>Python · Node.js · MCP · SQLite · Redis</code></summary>
+<summary><b>02 &nbsp;|&nbsp; Infrastructure Agents, LLM Gateways &amp; Local ML</b> &nbsp;—&nbsp; <code>Python · Node.js · MCP · ONNX · Multi-LLM</code></summary>
 <br/>
 
-Building always-on agents and gateway layers that connect language models to live servers, APIs, and structured datasets.
+Building always-on agents, low-latency routing layers, and local inference pipelines connected to real servers and APIs.
 
-- **24/7 Server Watchdogs:** Remote command execution, automated service triage, and real-time incident alerting for self-hosted Linux VPS boxes
-- **Multi-Provider LLM Gateways:** Unified routing, rate-limit handling, deterministic fallback chains, and Model Context Protocol (`MCP`) integrations
-- **Data &amp; Scoring Engines:** Quota-guarded API ingestion, single-pass enrichment, relational/SQLite persistence, and conversational messaging automation
+- **LLM Orchestration &amp; Providers:** Multi-provider routing and deterministic fallback chains across **Google Gemini**, **Anthropic Claude**, **OpenAI / Codex**, **Groq (LPU)**, **AWS Bedrock**, and local **Ollama** models, plus **Model Context Protocol (`MCP`)** servers
+- **Local ML &amp; Data Workflows:** **ONNX Runtime** local audio/voice alignment inference, plus **Anaconda**, **Jupyter**, and **NumPy** data analysis workflows
+- **Autonomous Ops:** 24/7 `systemd` service watchdogs, `Paramiko` SSH remote execution, automated fault triage, and quota-guarded API ingestion pipelines
 
 </details>
 
 <details>
-<summary><b>03 &nbsp;|&nbsp; Native Desktop &amp; Programmatic Media Systems</b> &nbsp;—&nbsp; <code>Windows · Electron · React · TypeScript · Remotion</code></summary>
+<summary><b>03 &nbsp;|&nbsp; Native Windows Systems, Browser Automation &amp; Media</b> &nbsp;—&nbsp; <code>C/C++ · Win32 · C#/.NET · Playwright · MV3 CDP</code></summary>
 <br/>
 
-Engineering local-first desktop utilities and automated rendering engines outside traditional browser apps.
+Engineering native desktop software, browser-protocol relays, headless automation, and programmatic rendering engines.
 
-- **Desktop Software:** Real-time Windows audio-recognition and synchronized overlay tooling with key-based activation and OTA delta updates
-- **Programmatic Video Pipelines:** Multi-agent short-form video composition, frame cover extraction, and deterministic MP4 rendering with Remotion
+- **Native Windows &amp; .NET:** **C / C++ Win32** desktop engineering (Direct3D / **HLSL shaders**, WinRT, real-time PCM16 audio processing, hardware motherboard binding, cryptographically signed OTA `.update` packages with auto-rollback) alongside **C# / .NET** Visual Studio desktop applications
+- **Browser Automation &amp; Extensions:** **Chrome Extensions (Manifest V3)** attaching via **Chrome DevTools Protocol (`debugger` CDP)** relays, plus headless automation and scraping with **Playwright**, **Puppeteer**, **Cheerio**, and **BeautifulSoup4**
+- **Programmatic Video:** Local multi-agent video composition and deterministic MP4 rendering with `React`, `TypeScript`, and `Remotion`
 
 </details>
 
 <details>
-<summary><b>04 &nbsp;|&nbsp; Full-Stack Web Architecture</b> &nbsp;—&nbsp; <code>Next.js · React 19 · TypeScript · Tailwind · Three.js · Sanity</code></summary>
+<summary><b>04 &nbsp;|&nbsp; Full-Stack Web, Serverless Edge &amp; Databases</b> &nbsp;—&nbsp; <code>Next.js · React 19 · FastAPI · Cloudflare D1 · Postgres</code></summary>
 <br/>
 
-Developing fast, server-rendered and static-prerendered web applications with clean data modeling and interactive frontends.
+Developing server-rendered web platforms, edge APIs, and relational/serverless data architectures.
 
-- **Frontend &amp; 3D:** Next.js App Router, React 19, Vite SSR prerendering, Tailwind CSS, and interactive Three.js scenes
-- **Backend &amp; Persistence:** Node.js, Express, headless CMS workflows (Sanity), Firebase, MySQL, Redis, and webhook-driven deployments
+- **Frontend &amp; Interactive UI:** **Next.js**, **React 19**, **TypeScript**, **Tailwind CSS**, **Vite** (SSR prerendering), **Three.js**, **Framer Motion**, **Lenis**, **Monaco Editor**, **React Flow**, **Recharts**, **Zod**, and **ESBuild / Oxlint / ESLint**
+- **Backend &amp; Real-Time:** **Node.js**, **Express**, **FastAPI**, **Flask**, **Socket.IO** / **WebSockets (`ws`)**, **Firebase Cloud Functions &amp; Admin SDK**, and **Cloudflare Pages**
+- **Databases &amp; CMS:** **Cloudflare D1** (serverless edge SQL), **PostgreSQL**, **Supabase**, **Prisma ORM**, **MySQL**, **SQLite**, **Microsoft SQL Server**, **Redis**, and **Sanity CMS**
 
 </details>
 
 <details>
-<summary><b>05 &nbsp;|&nbsp; Systems Internals, Forensics &amp; Network Engineering</b> &nbsp;—&nbsp; <code>Linux · Kali · OpenSSL · AWS · OCI · ESP32</code></summary>
+<summary><b>05 &nbsp;|&nbsp; Digital Forensics, Cryptography &amp; Network Engineering</b> &nbsp;—&nbsp; <code>Autopsy · Wireshark · OpenSSL · OCI · Nginx</code></summary>
 <br/>
 
-Hands-on infrastructure provisioning, low-level OS/network tuning, security labs, and embedded builds.
+Low-level disk/packet forensics, cryptographic tooling, self-hosted cloud infrastructure, and custom proxy stacks.
 
-- **Forensics &amp; Cryptography:** Raw `.dd` Windows disk-image forensics, symmetric/asymmetric encryption pipelines (`OpenSSL` RSA/AES), and isolated Kali / Metasploitable labs
-- **Cloud &amp; Custom Networking:** AWS &amp; Oracle Cloud (OCI) deployments, VPS-to-WSL migrations, and custom `sing-box` / `Hysteria2` proxy routing
-- **OS &amp; Hardware Tooling:** PowerShell network/memory optimization scripts (FakeDNS, DoH, IPv6, NIC power states) and `ESP32` + OLED C++/Arduino builds
+- **Forensics &amp; Cryptography:** Disk-image investigations with **Autopsy** and raw `.dd` images, packet inspection with **Wireshark** / `Npcap`, and **OpenSSL** RSA/AES/hashing workflows
+- **Cloud, Servers &amp; Virtualization:** **AWS** &amp; **Oracle Cloud (OCI)** VPS deployments, **Nginx** &amp; **Caddy** reverse proxies, and multi-VM VirtualBox security labs (`Kali`, `Metasploitable2`, `Ubuntu`, `Windows Server`)
+- **Networking &amp; OS Internals:** Custom `sing-box` and `Hysteria2` proxy routing, plus PowerShell Windows kernel/network optimization (FakeDNS, DoH, IPv6 routing, NIC power states)
 
 </details>
 
@@ -97,21 +100,29 @@ Hands-on infrastructure provisioning, low-level OS/network tuning, security labs
 ### `// stack`
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,php,bash,powershell,nextjs,react,tailwind,vite,threejs&theme=dark&perline=12" alt="Languages and Frontend" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,c,cpp,cs,dotnet,java,php,bash,powershell&theme=dark&perline=11" alt="Languages and Runtimes" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,electron,mysql,sqlite,redis,firebase,cloudflare,aws,linux,kali,git&theme=dark&perline=12" alt="Backend, Data, Cloud and Security" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vite,threejs,electron,nodejs,express,fastapi,flask,prisma&theme=dark&perline=11" alt="Frontend, Desktop and Backend Frameworks" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,supabase,firebase,cloudflare,aws,nginx,linux,kali&theme=dark&perline=11" alt="Databases, Cloud, Servers and OS" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/cms-sanity-161b22?style=flat-square&labelColor=0d1117&logo=sanity&logoColor=f03e2f" alt="Sanity" />
+  <img src="https://img.shields.io/badge/edge-cloudflare_pages_%26_d1-161b22?style=flat-square&labelColor=0d1117" alt="Cloudflare Pages & D1" />
   <img src="https://img.shields.io/badge/cloud-oracle_oci-161b22?style=flat-square&labelColor=0d1117" alt="Oracle OCI" />
+  <img src="https://img.shields.io/badge/cms-sanity-161b22?style=flat-square&labelColor=0d1117&logo=sanity&logoColor=f03e2f" alt="Sanity" />
+  <img src="https://img.shields.io/badge/native-win32_%C2%B7_hlsl_%C2%B7_onnx-161b22?style=flat-square&labelColor=0d1117" alt="Win32, HLSL & ONNX" />
+  <img src="https://img.shields.io/badge/browser-playwright_%C2%B7_puppeteer_%C2%B7_mv3_cdp-161b22?style=flat-square&labelColor=0d1117" alt="Playwright, Puppeteer & MV3 CDP" />
   <img src="https://img.shields.io/badge/media-remotion-161b22?style=flat-square&labelColor=0d1117" alt="Remotion" />
-  <img src="https://img.shields.io/badge/ai-multi--agent_%C2%B7_mcp-161b22?style=flat-square&labelColor=0d1117" alt="Multi-Agent & MCP" />
-  <img src="https://img.shields.io/badge/recon-nuclei_%C2%B7_sqlmap_%C2%B7_dalfox-161b22?style=flat-square&labelColor=0d1117" alt="Offensive CLI Tools" />
-  <img src="https://img.shields.io/badge/crypto-openssl_%C2%B7_forensics-161b22?style=flat-square&labelColor=0d1117" alt="OpenSSL & Forensics" />
-  <img src="https://img.shields.io/badge/net-sing--box_%C2%B7_hysteria2-161b22?style=flat-square&labelColor=0d1117" alt="sing-box & Hysteria2" />
+  <br/>
+  <img src="https://img.shields.io/badge/llms-gemini_%C2%B7_claude_%C2%B7_groq_%C2%B7_bedrock_%C2%B7_ollama_%C2%B7_mcp-161b22?style=flat-square&labelColor=0d1117" alt="LLM Providers & MCP" />
+  <img src="https://img.shields.io/badge/offensive-nmap_%C2%B7_nuclei_%C2%B7_metasploit_%C2%B7_ffuf_%C2%B7_subfinder_%C2%B7_httpx_%C2%B7_sqlmap-161b22?style=flat-square&labelColor=0d1117" alt="Offensive Security Arsenal" />
+  <br/>
+  <img src="https://img.shields.io/badge/osint_%26_forensics-shodan_%C2%B7_autopsy_%C2%B7_wireshark_%C2%B7_openssl-161b22?style=flat-square&labelColor=0d1117" alt="OSINT, Forensics & Crypto" />
+  <img src="https://img.shields.io/badge/network-sing--box_%C2%B7_hysteria2_%C2%B7_tor_%C2%B7_caddy-161b22?style=flat-square&labelColor=0d1117" alt="Networking & Proxies" />
+  <img src="https://img.shields.io/badge/quality-pytest_%C2%B7_ruff_%C2%B7_mypy_%C2%B7_bandit-161b22?style=flat-square&labelColor=0d1117" alt="Testing & Static Analysis" />
 </div>
 
 ---
