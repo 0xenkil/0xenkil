@@ -1,109 +1,131 @@
-<div align="center">
+# `0xenkil`
 
-  <a href="https://github.com/0xenkil">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=1100&color=10B981&center=true&vCenter=true&width=780&height=48&lines=Enuka+Nimsara++%2F%2F++0xenkil;Offensive+Security+%26+Autonomous+AI+Systems;Systems+%26+Web+Engineering+%40+Zeylon+Digital;Creator+of+GhostWire-V2%2C+Overseer+%26+Halo" alt="Enuka Nimsara — 0xenkil" />
-  </a>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1200&color=3FB950&vCenter=true&width=720&height=34&lines=%24+enuka_nimsara+%E2%80%94+offensive+security+%26+AI+systems+engineer;%24+autonomous+red-team+engines+%C2%B7+attack-graph+orchestration;%24+24%2F7+infrastructure+agents+%C2%B7+multi-provider+LLM+routing;%24+full-stack+architecture%2C+native+desktop+%26+network+tooling)](https://github.com/0xenkil)
 
-  <br/>
+[![Views](https://komarev.com/ghpvc/?username=0xenkil&style=flat-square&color=238636&labelColor=0d1117&label=views)](https://github.com/0xenkil)
+[![GitHub](https://img.shields.io/badge/github-0xenkil-161b22?style=flat-square&labelColor=0d1117&logo=github&logoColor=c9d1d9)](https://github.com/0xenkil)
+[![Focus](https://img.shields.io/badge/focus-security_%C2%B7_ai_agents_%C2%B7_systems-161b22?style=flat-square&labelColor=0d1117)](https://github.com/0xenkil)
+[![Timezone](https://img.shields.io/badge/tz-UTC%2B5%3A30-161b22?style=flat-square&labelColor=0d1117)](https://github.com/0xenkil)
 
-  <a href="https://github.com/0xenkil">
-    <img src="https://komarev.com/ghpvc/?username=0xenkil&style=flat-square&color=10b981&labelColor=0d1117&label=VIEWS" alt="Views" />
-  </a>
-  <a href="https://zeylondigital.dev">
-    <img src="https://img.shields.io/badge/ZEYLON_DIGITAL-zeylondigital.dev-161b22?style=flat-square&labelColor=0d1117&logo=cloudflare&logoColor=10b981" alt="Zeylon Digital" />
-  </a>
-  <a href="https://github.com/0xenkil">
-    <img src="https://img.shields.io/badge/GITHUB-0xenkil-161b22?style=flat-square&labelColor=0d1117&logo=github&logoColor=c9d1d9" alt="GitHub" />
-  </a>
-  <img src="https://img.shields.io/badge/EDUCATION-VU_%2F_NSBM_CYBERSECURITY-161b22?style=flat-square&labelColor=0d1117" alt="Cybersecurity Undergraduate" />
-  <img src="https://img.shields.io/badge/LOC-SRI_LANKA_(UTC%2B5%3A30)-161b22?style=flat-square&labelColor=0d1117" alt="Sri Lanka" />
+---
 
-</div>
+### `// about`
 
+I'm **Enuka Nimsara** (`0xenkil`) — an engineer focused on **autonomous offensive security tooling**, **multi-agent AI systems**, and **production software architecture**. I build deterministic pipelines that connect LLMs, security CLIs, Linux infrastructure, and modern web/desktop stacks without brittle manual workflows.
+
+```yaml
+identity:   Enuka Nimsara (0xenkil)
+domains:    [offensive-security, autonomous-agents, full-stack, systems-infra]
+runtime:    [python, typescript, c++, bash, powershell, linux]
+standards:  zero-hardcoding logic, reproducible evidence, strict verification
+```
+
+---
+
+### `// repositories`
+
+| Repository | Architecture &amp; Scope | Core Stack |
+| :--- | :--- | :--- |
+| **[GhostWire-V2](https://github.com/0xenkil/GhostWire-V2)** | Autonomous AI red-team &amp; penetration testing engine with multi-agent orchestration, self-learning WAF evasion, dynamic CVE mapping, and attack-graph reasoning. | `Python` `Multi-Agent` `Security CLIs` |
+| **[overseer](https://github.com/0xenkil/overseer)** | 24/7 autonomous AI sysadmin agent that manages self-hosted Linux servers from Telegram — executes ops tasks, monitors daemons, and alerts when services fail. | `Python` `Linux` `Telegram` `DevOps` |
+| **[GhostRecon](https://github.com/0xenkil/GhostRecon)** | AI-assisted web &amp; attack-surface reconnaissance sibling of GhostWire for automated subdomain discovery, fingerprinting, and structured OSINT output. | `Python` `OSINT` `Recon` |
+
+---
+
+### `// systems_&_engineering`
+
+<details open>
+<summary><b>01 &nbsp;|&nbsp; Offensive Security &amp; Autonomous Red-Team Engines</b> &nbsp;—&nbsp; <code>Python · Attack Graphs · Security CLIs</code></summary>
 <br/>
 
-<div align="center">
-  <img src="./assets/hero-terminal.svg" width="100%" alt="0xenkil live system terminal" />
-</div>
+Designing multi-agent security frameworks that coordinate real offensive tools under strict execution guardrails and verifiable reporting.
 
-<br/>
-
-<div align="center">
-  <img src="./assets/signal.svg" width="100%" alt="" />
-</div>
-
-### `// flagship_systems`
-
-<div align="center">
-  <a href="https://github.com/0xenkil/GhostWire-V2"><img src="./assets/card-ghostwire.svg" width="49%" alt="GhostWire-V2" /></a>
-  <a href="https://github.com/0xenkil/overseer"><img src="./assets/card-overseer.svg" width="49%" alt="overseer" /></a>
-  <br/><br/>
-  <a href="https://github.com/0xenkil/GhostRecon"><img src="./assets/card-ghostrecon.svg" width="49%" alt="GhostRecon" /></a>
-  <a href="https://zeylondigital.dev"><img src="./assets/card-zeylon.svg" width="49%" alt="Zeylon Digital & LeadGen" /></a>
-  <br/><br/>
-  <img src="./assets/card-halo.svg" width="49%" alt="Halo Desktop" />
-  <a href="https://github.com/0xenkil/nsbm-campus-merch-hub"><img src="./assets/card-merch.svg" width="49%" alt="nsbm-campus-merch-hub" /></a>
-</div>
-
-<br/>
-
-<details>
-<summary><code>+ view additional labs, tooling &amp; hardware builds</code></summary>
-<br/>
-
-- **Reel Studio (`Remotion` + `React` + `TypeScript`):** Local multi-agent short-form video rendering pipeline with automated compositions, frame covers, and deterministic MP4 output.
-- **Digital Forensics &amp; Cryptography (`OpenSSL` + `Kali` + `Disk Forensics`):** Raw `.dd` Windows image forensics, RSA/AES encryption pipelines, social-engineering lab simulations, and isolated Metasploitable environments.
-- **Windows &amp; Network Internals (`PC-Janitor` + `RamOptimizer` + `sing-box` / `Hysteria2`):** PowerShell kernel/network tuning utilities (FakeDNS, DoH, IPv6 routing, Ethernet power-state hardening) and custom proxy client stacks.
-- **Hardware &amp; Game Bots (`ESP32` + `OLED` + `Node.js`):** Microcontroller OLED telemetry builds in Arduino/C++ and autonomous AI game bots (`mc-ai-bot`).
+- **Orchestration &amp; Reasoning:** Zero-hardcoding decision loops, attack-graph state tracking, dynamic CVE correlation, and adaptive WAF evasion
+- **Tool Runners:** Automated execution, parsing, and output sanitization across `nuclei`, `sqlmap`, `dalfox`, `whatweb`, and subdomain enumeration pipelines
+- **Reliability &amp; Auditing:** Hallucination-prevention checks, structured report fusion, JSONL trace logging, and static verification (`bandit`, `mypy`, `flake8`)
 
 </details>
 
+<details>
+<summary><b>02 &nbsp;|&nbsp; Infrastructure Agents, LLM Routing &amp; Data Pipelines</b> &nbsp;—&nbsp; <code>Python · Node.js · MCP · SQLite · Redis</code></summary>
 <br/>
 
-<div align="center">
-  <img src="./assets/signal.svg" width="100%" alt="" />
-</div>
+Building always-on agents and gateway layers that connect language models to live servers, APIs, and structured datasets.
 
-### `// stack_&_arsenal`
+- **24/7 Server Watchdogs:** Remote command execution, automated service triage, and real-time incident alerting for self-hosted Linux VPS boxes
+- **Multi-Provider LLM Gateways:** Unified routing, rate-limit handling, deterministic fallback chains, and Model Context Protocol (`MCP`) integrations
+- **Data &amp; Scoring Engines:** Quota-guarded API ingestion, single-pass enrichment, relational/SQLite persistence, and conversational messaging automation
+
+</details>
+
+<details>
+<summary><b>03 &nbsp;|&nbsp; Native Desktop &amp; Programmatic Media Systems</b> &nbsp;—&nbsp; <code>Windows · Electron · React · TypeScript · Remotion</code></summary>
+<br/>
+
+Engineering local-first desktop utilities and automated rendering engines outside traditional browser apps.
+
+- **Desktop Software:** Real-time Windows audio-recognition and synchronized overlay tooling with key-based activation and OTA delta updates
+- **Programmatic Video Pipelines:** Multi-agent short-form video composition, frame cover extraction, and deterministic MP4 rendering with Remotion
+
+</details>
+
+<details>
+<summary><b>04 &nbsp;|&nbsp; Full-Stack Web Architecture</b> &nbsp;—&nbsp; <code>Next.js · React 19 · TypeScript · Tailwind · Three.js · Sanity</code></summary>
+<br/>
+
+Developing fast, server-rendered and static-prerendered web applications with clean data modeling and interactive frontends.
+
+- **Frontend &amp; 3D:** Next.js App Router, React 19, Vite SSR prerendering, Tailwind CSS, and interactive Three.js scenes
+- **Backend &amp; Persistence:** Node.js, Express, headless CMS workflows (Sanity), Firebase, MySQL, Redis, and webhook-driven deployments
+
+</details>
+
+<details>
+<summary><b>05 &nbsp;|&nbsp; Systems Internals, Forensics &amp; Network Engineering</b> &nbsp;—&nbsp; <code>Linux · Kali · OpenSSL · AWS · OCI · ESP32</code></summary>
+<br/>
+
+Hands-on infrastructure provisioning, low-level OS/network tuning, security labs, and embedded builds.
+
+- **Forensics &amp; Cryptography:** Raw `.dd` Windows disk-image forensics, symmetric/asymmetric encryption pipelines (`OpenSSL` RSA/AES), and isolated Kali / Metasploitable labs
+- **Cloud &amp; Custom Networking:** AWS &amp; Oracle Cloud (OCI) deployments, VPS-to-WSL migrations, and custom `sing-box` / `Hysteria2` proxy routing
+- **OS &amp; Hardware Tooling:** PowerShell network/memory optimization scripts (FakeDNS, DoH, IPv6, NIC power states) and `ESP32` + OLED C++/Arduino builds
+
+</details>
+
+---
+
+### `// stack`
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,java,php,bash,powershell,html,css&theme=dark&perline=10" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,php,bash,powershell,nextjs,react,tailwind,vite,threejs&theme=dark&perline=12" alt="Languages and Frontend" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vite,threejs,electron,nodejs,express,git,github&theme=dark&perline=10" alt="Web, 3D and Desktop" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,redis,firebase,cloudflare,aws,linux,kali,arduino,vscode&theme=dark&perline=10" alt="Data, Cloud, Security and Hardware" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,electron,mysql,sqlite,redis,firebase,cloudflare,aws,linux,kali,git&theme=dark&perline=12" alt="Backend, Data, Cloud and Security" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/CMS-Sanity-161b22?style=flat-square&labelColor=0d1117&logo=sanity&logoColor=f03e2f" alt="Sanity" />
-  <img src="https://img.shields.io/badge/CLOUD-Oracle_OCI-161b22?style=flat-square&labelColor=0d1117" alt="Oracle OCI" />
-  <img src="https://img.shields.io/badge/VIDEO-Remotion-161b22?style=flat-square&labelColor=0d1117" alt="Remotion" />
-  <img src="https://img.shields.io/badge/AGENTS-Multi--Agent_LLMs_%26_MCP-161b22?style=flat-square&labelColor=0d1117" alt="Multi-Agent LLMs & MCP" />
-  <img src="https://img.shields.io/badge/BOTS-Telegram_%26_WhatsApp-161b22?style=flat-square&labelColor=0d1117&logo=telegram&logoColor=26A5E4" alt="Telegram & WhatsApp" />
-  <br/>
-  <img src="https://img.shields.io/badge/OFFENSIVE-Nuclei_%C2%B7_SQLMap_%C2%B7_Dalfox-161b22?style=flat-square&labelColor=0d1117" alt="Offensive Security Tools" />
-  <img src="https://img.shields.io/badge/SECURITY-OpenSSL_%26_Digital_Forensics-161b22?style=flat-square&labelColor=0d1117" alt="OpenSSL & Forensics" />
-  <img src="https://img.shields.io/badge/NETWORK-sing--box_%26_Hysteria2-161b22?style=flat-square&labelColor=0d1117" alt="sing-box & Hysteria2" />
+  <img src="https://img.shields.io/badge/cms-sanity-161b22?style=flat-square&labelColor=0d1117&logo=sanity&logoColor=f03e2f" alt="Sanity" />
+  <img src="https://img.shields.io/badge/cloud-oracle_oci-161b22?style=flat-square&labelColor=0d1117" alt="Oracle OCI" />
+  <img src="https://img.shields.io/badge/media-remotion-161b22?style=flat-square&labelColor=0d1117" alt="Remotion" />
+  <img src="https://img.shields.io/badge/ai-multi--agent_%C2%B7_mcp-161b22?style=flat-square&labelColor=0d1117" alt="Multi-Agent & MCP" />
+  <img src="https://img.shields.io/badge/recon-nuclei_%C2%B7_sqlmap_%C2%B7_dalfox-161b22?style=flat-square&labelColor=0d1117" alt="Offensive CLI Tools" />
+  <img src="https://img.shields.io/badge/crypto-openssl_%C2%B7_forensics-161b22?style=flat-square&labelColor=0d1117" alt="OpenSSL & Forensics" />
+  <img src="https://img.shields.io/badge/net-sing--box_%C2%B7_hysteria2-161b22?style=flat-square&labelColor=0d1117" alt="sing-box & Hysteria2" />
+</div>
+
+---
+
+### `// activity`
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0xenkil&theme=github_dark" width="100%" alt="0xenkil Profile Summary" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/signal.svg" width="100%" alt="" />
-</div>
-
-### `// telemetry`
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0xenkil&theme=github_dark" width="100%" alt="0xenkil Profile Details" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=0xenkil&background=0D1117&border=21262D&stroke=21262D&ring=10B981&fire=06B6D4&currStreakNum=F0F6FC&sideNums=06B6D4&currStreakLabel=10B981&sideLabels=8B949E&dates=6E7681&border_radius=10" height="170" alt="0xenkil Streak" />
+  <img src="https://streak-stats.demolab.com/?user=0xenkil&background=0D1117&border=2E343B&stroke=2E343B&ring=3FB950&fire=3FB950&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=3FB950&sideLabels=8B949E&dates=6E7681&border_radius=6" height="165" alt="0xenkil Streak" />
   &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0xenkil&theme=github_dark" height="170" alt="Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0xenkil&theme=github_dark" height="165" alt="0xenkil Stats" />
 </div>
