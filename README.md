@@ -4,7 +4,6 @@
 
 [![Views](https://komarev.com/ghpvc/?username=0xenkil&style=flat-square&color=238636&labelColor=0d1117&label=views)](https://github.com/0xenkil)
 [![Zeylon Digital](https://img.shields.io/badge/founder-zeylon_digital-161b22?style=flat-square&labelColor=0d1117)](https://zeylondigital.dev)
-[![Website](https://img.shields.io/badge/web-zeylondigital.dev-161b22?style=flat-square&labelColor=0d1117)](https://zeylondigital.dev)
 [![GitHub](https://img.shields.io/badge/github-0xenkil-161b22?style=flat-square&labelColor=0d1117&logo=github&logoColor=c9d1d9)](https://github.com/0xenkil)
 [![Timezone](https://img.shields.io/badge/tz-UTC%2B5%3A30-161b22?style=flat-square&labelColor=0d1117)](https://github.com/0xenkil)
 
@@ -12,15 +11,22 @@
 
 ### `// about`
 
-Founder at **[Zeylon Digital](https://zeylondigital.dev)**, driven by curiosity and figuring out how systems actually behave under the hood. Most of my time goes into **offensive security automation**, **autonomous AI agents**, **production web &amp; native systems**, and **building tools** that turn complex manual work into clean, reliable pipelines.
+Driven by curiosity and figuring out how systems actually behave under the hood. Most of my time goes into **offensive security automation**, **autonomous AI agents**, **native &amp; serverless systems**, and **building tools** that turn complex manual work into clean, reliable pipelines.
 
 ```yaml
 handle:     0xenkil
-role:       Founder @ Zeylon Digital (zeylondigital.dev)
+venture:    Zeylon Digital — Founder (zeylondigital.dev)
 interests:  [offensive-security, autonomous-agents, native-systems, full-stack, cloud-infra]
 languages:  [python, typescript, javascript, c, c++, c#, java, php, sql, bash, powershell]
 approach:   break it to understand it, verify the output, automate the rest
 ```
+
+---
+
+### `// work`
+
+**[Zeylon Digital](https://zeylondigital.dev)** &nbsp;·&nbsp; `Founder`  
+Architecting custom web platforms, interactive digital experiences, and automated business systems — built on Next.js, React 19, Three.js, headless CMS workflows, and serverless edge infrastructure.
 
 ---
 
