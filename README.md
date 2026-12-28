@@ -1,20 +1,22 @@
 # Enuka Nimsara
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1200&color=3FB950&vCenter=true&width=680&height=36&lines=0xenkil++%2F%2F++Offensive+Security+%26+AI;Exploring+how+systems+work+under+the+hood;Building+autonomous+agents+%26+security+tooling;Automating+everything+worth+repeating)](https://github.com/0xenkil)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1200&color=3FB950&vCenter=true&width=680&height=36&lines=0xenkil++%2F%2F++Offensive+Security+%26+AI;Founder+%40+Zeylon+Digital;Exploring+how+systems+work+under+the+hood;Building+autonomous+agents+%26+security+tooling;Automating+everything+worth+repeating)](https://github.com/0xenkil)
 
 [![Views](https://komarev.com/ghpvc/?username=0xenkil&style=flat-square&color=238636&labelColor=0d1117&label=views)](https://github.com/0xenkil)
+[![Zeylon Digital](https://img.shields.io/badge/founder-zeylon_digital-161b22?style=flat-square&labelColor=0d1117)](https://zeylondigital.dev)
+[![Website](https://img.shields.io/badge/web-zeylondigital.dev-161b22?style=flat-square&labelColor=0d1117)](https://zeylondigital.dev)
 [![GitHub](https://img.shields.io/badge/github-0xenkil-161b22?style=flat-square&labelColor=0d1117&logo=github&logoColor=c9d1d9)](https://github.com/0xenkil)
-[![Focus](https://img.shields.io/badge/focus-security_%C2%B7_ai_agents_%C2%B7_systems-161b22?style=flat-square&labelColor=0d1117)](https://github.com/0xenkil)
 [![Timezone](https://img.shields.io/badge/tz-UTC%2B5%3A30-161b22?style=flat-square&labelColor=0d1117)](https://github.com/0xenkil)
 
 ---
 
 ### `// about`
 
-Driven by curiosity and figuring out how systems actually behave under the hood. Most of my time goes into **offensive security automation**, **autonomous AI agents**, **native & serverless systems**, and **building tools** that turn complex manual work into clean, reliable pipelines.
+Founder at **[Zeylon Digital](https://zeylondigital.dev)**, driven by curiosity and figuring out how systems actually behave under the hood. Most of my time goes into **offensive security automation**, **autonomous AI agents**, **production web &amp; native systems**, and **building tools** that turn complex manual work into clean, reliable pipelines.
 
 ```yaml
 handle:     0xenkil
+role:       Founder @ Zeylon Digital (zeylondigital.dev)
 interests:  [offensive-security, autonomous-agents, native-systems, full-stack, cloud-infra]
 languages:  [python, typescript, javascript, c, c++, c#, java, php, sql, bash, powershell]
 approach:   break it to understand it, verify the output, automate the rest
